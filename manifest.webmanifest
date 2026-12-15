@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "디저트런",
+  "short_name": "디저트런",
+  "lang": "ko",
+  "description": "디저트 친구들과 사탕을 모으며 달리는 게임",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffbd78",
+  "background_color": "#fff5df",
+  "icons": [
+    {
+      "src": "/icons/cookie-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/cookie-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
