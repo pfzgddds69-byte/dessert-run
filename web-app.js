@@ -22,7 +22,7 @@
 
   const prefix = 'dessert-run-';
   const format = 'dessert-run-save-v1';
-  const numbers = ['best', 'candy', 'eggs', 'equipped', 'halloween-eggs', 'pet'];
+  const numbers = ['best', 'candy', 'easy-best-meters', 'eggs', 'equipped', 'halloween-eggs', 'pet'];
   const strings = ['dress', 'friend-id', 'nickname', 'player-id', 'reward-title',
     'nyang-pet-recovery-v2', 'nyang-recovery-202612-v1'];
   const arrays = ['friends', 'gift-sent', 'gift-used', 'hero-quick-slots-v1', 'house',
